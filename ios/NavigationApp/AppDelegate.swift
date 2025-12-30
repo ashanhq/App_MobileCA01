@@ -24,7 +24,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     window = UIWindow(frame: UIScreen.main.bounds)
 
     factory.startReactNative(
-      withModuleName: "B9IS126MobileApp",
+      withModuleName: "NavigationApp",
       in: window,
       launchOptions: launchOptions
     )
